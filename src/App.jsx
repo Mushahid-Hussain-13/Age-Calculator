@@ -57,15 +57,15 @@ const App = () => {
   }
 
   return (
-    <div className="w-full h-screen bg-[linear-gradient(90deg,rgba(99,65,65,0.78)_0%,rgba(222,22,22,0.94)_50%,rgba(252,176,69,0.88)_100%)] flex items-center justify-center px-5 relative">
+    <div className="w-full h-screen bg-[linear-gradient(90deg,rgba(102,126,234,0.8)_0%,rgba(118,75,162,0.85)_100%)] flex items-center justify-center px-5 relative">
       <div className="bg-white text-black rounded-sm p-4 w-sm sm:w-md">
         <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-center">
-          <span className="text-transparent bg-[linear-gradient(90deg,rgba(224,31,111,0.75)_25%,rgba(255,0,4,1)_100%)] bg-clip-text">
+          <span className="text-transparent bg-[linear-gradient(90deg,rgba(132,13,212,1)_0%,rgba(227,18,49,1)_100%)] bg-clip-text">
             React Js
           </span>{" "}
           Age Calculator
         </h1>
-
+        <label htmlFor="dob">Date of Birth: </label>
         <input
           type="date"
           value={userInput}
@@ -76,7 +76,7 @@ const App = () => {
 
         <button
           onClick={calculateAge}
-          className='bg-[#db2020] hover:bg-[linear-gradient(90deg,rgba(132,13,212,1)_0%,rgba(227,18,49,1)_100%)] text-white px-4 py-2 cursor-pointer rounded-sm w-max mx-auto flex items-center gap-2 relative transition-all duration-300 hover:transform hover:-translate-y-1.5 hover:shadow-sm hover:shadow-red-800'
+          className='bg-[#771bf0] hover:bg-[linear-gradient(90deg,rgba(132,13,212,1)_0%,rgba(227,18,49,1)_100%)] text-white px-4 py-2 cursor-pointer rounded-sm w-max mx-auto flex items-center gap-2 relative transition-all duration-300 hover:transform hover:-translate-y-1.5 hover:shadow-sm hover:shadow-red-800 active:scale-95 active:bg-[linear-gradient(90deg,rgba(132,13,212,1)_0%,rgba(227,18,49,1)_100%)] '
         >
           Calculate Age
           <span><Send size={20} /></span>
